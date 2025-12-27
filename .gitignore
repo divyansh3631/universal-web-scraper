@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+node_modules/
+dist/
+.env
+.vscode/
+*.log
+*.sqlite
+.DS_Store
